@@ -41,11 +41,16 @@ network URL so phones on the same Wi-Fi can join.
 
 ## Deploy
 
+Cloudflare builds and deploys automatically on every push to `main`
+(Workers Builds: build `npm run build`, deploy `npx wrangler deploy`).
+To deploy by hand instead:
+
 ```sh
 npm run deploy
 ```
 
 Wrangler prints the `https://frameit.<you>.workers.dev` URL to share.
+After a deploy, refresh the app on each phone so the cached version updates.
 
 ## Tests
 
