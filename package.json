@@ -5,8 +5,8 @@
   "description": "Game Night: phone-based party games (FrameIt, FOMO) for the whole family.",
   "type": "module",
   "scripts": {
-    "setup": "npm install react react-dom partysocket partyserver && npm install -D vite @vitejs/plugin-react vite-plugin-pwa wrangler concurrently",
-    "dev":"concurrently -k -n worker,app \"wrangler dev --port 8787\" \"vite --host\"",
+    "setup": "npm install",
+    "dev": "concurrently -k -n worker,app \"wrangler dev --port 8787\" \"vite --host\"",
     "predev": "vite build",
     "build": "vite build",
     "deploy": "vite build && wrangler deploy",
@@ -14,5 +14,18 @@
   },
   "engines": {
     "node": ">=20"
+  },
+  "dependencies": {
+    "partyserver": "latest",
+    "partysocket": "^1.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "concurrently": "^9.0.0",
+    "vite": "^7.0.0",
+    "vite-plugin-pwa": "^1.0.0",
+    "wrangler": "^4.0.0"
   }
 }

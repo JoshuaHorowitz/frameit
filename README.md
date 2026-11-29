@@ -23,11 +23,9 @@ game's settings and question/prompt bank are remembered between plays.
 ## First-time setup
 
 ```sh
-npm run setup     # installs React, Vite, PartyServer, Wrangler and friends (latest versions)
+npm install
 npx wrangler login
 ```
-
-`npm run setup` adds the dependencies to `package.json`; commit that change.
 
 ## Run it locally
 
